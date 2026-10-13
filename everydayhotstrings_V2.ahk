@@ -367,6 +367,7 @@ return  ; This makes the above hotstrings do nothing so that they override the i
 ::whove::who've
 ::whys::why's
 ::unsos*::unsolicited
+::hows::how's
 
 
 ;------------------------------------------------------------------------------  
