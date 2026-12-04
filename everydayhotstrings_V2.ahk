@@ -5425,7 +5425,7 @@ return  ; This makes the above hotstrings do nothing so that they override the i
 ::vell::well
 ::werre::were
 ::wern't::weren't
-::waht::what
+;::waht::what
 ::whta::what
 ::whn::when
 ::whent he::when the
