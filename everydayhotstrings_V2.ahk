@@ -178,7 +178,7 @@ EncodeURIComponent(str) {
 :*?:;sup7::⁷
 :*?:;sup8::⁸
 :*?:;sup9::⁹
-:*?:;x::×
+:*?:;sx::×
 
 :*?:;st::
 {
